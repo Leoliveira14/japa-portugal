@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://japaportugal.netlify.app/sitemap.xml

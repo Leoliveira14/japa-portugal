@@ -1,0 +1,11 @@
+Para usar um vídeo real do sushiman a cortar o salmão:
+
+1. Guarde o vídeo nesta pasta com o nome:  salmao.mp4
+2. Pronto. O site deteta o ficheiro e troca a ilustração animada pelo vídeo,
+   que avança e recua conforme o visitante faz scroll.
+
+Dicas para o vídeo ficar fluido no scroll:
+- 10 a 25 segundos, horizontal (16:9), sem som.
+- Até ~8 MB. Exporte em H.264 com keyframes frequentes, por exemplo:
+  ffmpeg -i original.mp4 -an -vf "scale=1920:-2" -c:v libx264 -crf 24 -g 6 -movflags +faststart salmao.mp4
+- Se não houver vídeo, o site mostra a ilustração animada (não precisa de fazer nada).

@@ -1,0 +1,11 @@
+{
+  "name": "Japa Portugal",
+  "short_name": "Japa",
+  "description": "Restaurante japonês e rodízio em Fátima.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0d0c",
+  "theme_color": "#0f0d0c",
+  "lang": "pt-PT",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
